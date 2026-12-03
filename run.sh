@@ -9,7 +9,7 @@ fi
 
 echo "Running batch text difficulty analysis on data/game_texts/..."
 echo ""
-.venv/bin/python -m src.batch_export
+.venv/bin/python ./src/batch_export.py
 
 echo ""
 echo "[DONE] Results saved to:"

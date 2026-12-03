@@ -11,7 +11,7 @@ if not exist ".venv\Scripts\python.exe" (
 
 echo Running batch text difficulty analysis on data\game_texts\...
 echo.
-".venv\Scripts\python.exe" -m src.batch_export
+".venv\Scripts\python.exe" ./src/batch_export.py
 
 if errorlevel 1 (
     echo.

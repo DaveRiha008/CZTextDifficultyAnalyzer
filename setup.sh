@@ -5,6 +5,8 @@ cd "$(dirname "$0")"
 echo "==================================================="
 echo "  CZTextAnalyzer - First-Time Setup (macOS)"
 echo "==================================================="
+echo "  The MacOS version has not been tested - in case of issues, please contact riha.david008@gmail.com"
+echo "==================================================="
 echo ""
 
 find_python() {
